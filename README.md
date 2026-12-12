@@ -1,16 +1,18 @@
-## Hi there 👋
+. . . mylo , mp4 . . .
 
-<!--
-**mp4bits/mp4bits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+he/xe/it , 20 
 
-Here are some ideas to get you started:
+<p align="center"> ━━━━━━ 💠💠💠 ━━━━━━
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+c+h always ok , w2i
+
+mephone4 introject professionally diagnosed w did but refrain from referring to me as mephone i will personally kill you. mp4 or 4 is ok 
+
+
+![test](https://media1.tenor.com/m/igviNrf9PuAAAAAC/inanimate-insanity-ii.gif)
+
+basic dni
+pro/comshippers , -16 (c+h still ok but i do not want to be friends) , unprofessionally diagnosed systems are on thin ice. by this i mean those tiktok self diagnosers, if you dont have access to therapy or do not wish to seek a diagnosis due to the negative effects of it that is entirely understandable and you dont apply to this dni. mephone4 yumeshippers also thin ice due to past negative encounters. i am not the webshow character and i am not your boyfriend.
+
+big wip
