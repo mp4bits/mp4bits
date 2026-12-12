@@ -28,6 +28,6 @@ always iwc i tend to get upset easily over little things but i will never lash o
 i have a fulltime job i might vanish from ponytown for a few days
 
 ![mrrp](https://undertale.wiki/d/uploads/default/original/2X/9/99b8b1feef158831841508ee9c98f1544c3f05f8.png)
-main interests are object shows , backrooms, nitw , tadc , utdr , etc
+main interests are object shows , backrooms, nitw , tadc , utdr , regretevator , etc
 
 big wip
