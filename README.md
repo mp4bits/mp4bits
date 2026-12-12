@@ -25,4 +25,5 @@ cobs skins make me a little uncomfortable but i wont hide you or lose my mind wo
 
 always iwc i tend to get upset easily over little things but i will never lash out at anybody for it i will most likely just go quiet for a while as stated above
 
+![mrrp](https://undertale.wiki/d/uploads/default/original/2X/9/99b8b1feef158831841508ee9c98f1544c3f05f8.png)
 big wip
